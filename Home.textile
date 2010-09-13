@@ -1,1 +1,2 @@
-Nothing to see here...
+For Docs, License, Tests, and pre-packed downloads, see:
+http://documentcloud.github.com/underscore/
