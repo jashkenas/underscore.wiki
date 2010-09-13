@@ -1,1 +1,8 @@
-Nothing to see here...
+<div style="float: right; margin-right: 25px;">
+!http://jashkenas.s3.amazonaws.com/images/cloud_crowd/logo.png!
+</div>
+
+<pre style="width: 320px;">
+# Install the gem:
+sudo gem install cloud-crowd
+</pre>
