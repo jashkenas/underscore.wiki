@@ -18,8 +18,8 @@ _(“fabio”).capitalize();
 
 h3. Mixins in the Wild
 
-p. *Matt Mueller*, "Underscore Extension: Observer Pattern":http://mattmueller.me/blog/underscore-extension-observer-pattern is a set of four Node-like methods – **on**, **once**, **emit**, and **removeEvent**.
+*. *Matt Mueller*, "Underscore Extension: Observer Pattern":http://mattmueller.me/blog/underscore-extension-observer-pattern is a set of four Node-like methods – **on**, **once**, **emit**, and **removeEvent**.
 
-p. *Steven Black*, in "this gist":https://gist.github.com/814992  **_.prune**: Return an object who's members are culled to match a reference array of keys.
+*. *Steven Black*, in "this gist":https://gist.github.com/814992  **_.prune**: Return an object who's members are culled to match a reference array of keys.
 
 ***
