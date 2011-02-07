@@ -20,6 +20,6 @@ h4. Mixins in the Wild
 
 p. *Matt Mueller*, "Underscore Extension: Observer Pattern":http://mattmueller.me/blog/underscore-extension-observer-pattern is a set of four Node-like methods – **on**, **once**, **emit**, and **removeEvent**.
 
-p. *Steven Black", "prune mixin":https://gist.github.com/814992 Return an object who's members match a reference array of keys.
+p. *Steven Black*, in this Gist "prune mixin":https://gist.github.com/814992 Return an object who's members match a reference array of keys.
 
 ***
