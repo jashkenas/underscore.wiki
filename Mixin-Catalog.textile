@@ -16,6 +16,8 @@ _(“fabio”).capitalize();
 => “Fabio”
 ```
 
+***
+
 h3. Mixins in the Wild
 
 p. (update me!)
@@ -24,4 +26,4 @@ p. (update me!)
 
 * *Steven Black*, in "this gist":https://gist.github.com/814992  **_.prune**: Return an object who's members are culled to match a reference array of keys.
 
-***
+
