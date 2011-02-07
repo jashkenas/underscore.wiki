@@ -1,10 +1,10 @@
-.p This page serves to catalog shared underscore mixins, here and elsewhere.
+p. This page serves to catalog shared underscore mixins, here and elsewhere.
 
-.h4 Mixin Syntax
+h4. Mixin Syntax
 
-bc    mixin_.mixin(object)
+bc.    mixin_.mixin(object)
 
-.p Allows you to extend Underscore with your own utility functions. Pass a hash of {name: function} definitions to have your functions added to the Underscore object, as well as the OOP wrapper.
+p. Allows you to extend Underscore with your own utility functions. Pass a hash of {name: function} definitions to have your functions added to the Underscore object, as well as the OOP wrapper.
 
 pre
 _.mixin({
