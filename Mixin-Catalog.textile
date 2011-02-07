@@ -1,6 +1,6 @@
 p. This page serves to catalog shared underscore mixins, here and elsewhere.
 
-h3. Background: Mixin Syntax
+h5. Background: Mixin Syntax
 
 bc. _.mixin(object)
 
