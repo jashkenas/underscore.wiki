@@ -15,3 +15,7 @@ _.mixin({
 _(“fabio”).capitalize();
 => “Fabio”
 ```
+
+h4. Mixins in the Wild
+
+p. *Matt Mueller*, **Underscore Extension: Observer Pattern**:http://mattmueller.me/blog/underscore-extension-observer-pattern is a set of four Node-like methods – **on**, **once**, **emit**, and **removeEvent**.
