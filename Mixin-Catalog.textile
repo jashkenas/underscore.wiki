@@ -2,11 +2,11 @@ p. This page serves to catalog shared underscore mixins, here and elsewhere.
 
 h4. Mixin Syntax
 
-bc.    mixin_.mixin(object)
+bc. _.mixin(object)
 
 p. Allows you to extend Underscore with your own utility functions. Pass a hash of {name: function} definitions to have your functions added to the Underscore object, as well as the OOP wrapper.
 
-pre
+bc..
 _.mixin({
 capitalize : function(string) {
 return string.charAt(0).toUpperCase() + string.substring(1).toLowerCase();
