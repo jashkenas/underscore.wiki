@@ -26,7 +26,9 @@ p. (update me!)
 
 * *Eduard Tsech*  has a sweet git repo named "underscore.string":https://github.com/edtsech/underscore.string which adds many string functions to Underscore.js through mixins.
 
-* *Omar Yasin* mixin provides "this gist":https://gist.github.com/669186 that provides a 'printf'-like functionality
+* *Omar Yasin* published a mixin in "this gist":https://gist.github.com/669186 that provides a 'printf'-like functionality
+
+* *Xavier Spriet* has "this gist":https://gist.github.com/810311 that has a mixin to emulate ruby's Array#each_slice method.
 
 * *Francesco Agati* provides "this gist":https://gist.github.com/557249 with **_.selectIf**
 
