@@ -24,6 +24,8 @@ p. (update me!)
 
 * *Matt Mueller*, "Underscore Extension: Observer Pattern":http://mattmueller.me/blog/underscore-extension-observer-pattern is a set of four Node-like methods – **_.on**, **_.once**, **_.emit**, and **_.removeEvent**.
 
+* *"Eduard Tsech":https://github.com/edtsech * has a neat repo named "underscore.string":https://github.com/edtsech/underscore.string which adds many string functions to Underscore.js through mixins.
+
 * *Steven Black*, in "this gist":https://gist.github.com/814992  **_.prune**: Return an object who's members are culled to match a reference array of keys.
 
 
