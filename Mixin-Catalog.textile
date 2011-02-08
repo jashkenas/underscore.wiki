@@ -26,7 +26,9 @@ p. (update me!)
 
 * *Eduard Tsech*  has a sweet git repo named "underscore.string":https://github.com/edtsech/underscore.string which adds many string functions to Underscore.js through mixins.
 
-* *Francesco Agati* provides "this gist":https://gist.github.com/557249 with **_.select_if**
+* *Omar Yasin* mixin provides "this gist":https://gist.github.com/669186 that provides a 'printf'-like functionality
+
+* *Francesco Agati* provides "this gist":https://gist.github.com/557249 with **_.selectIf**
 
 * *Steven Black*, in "this gist":https://gist.github.com/814992  **_.prune**: Return an object who's members are culled to match a reference array of keys.
 
