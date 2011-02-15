@@ -34,5 +34,5 @@ p. (update me!)
 
 * *Steven Black*, in "this gist":https://gist.github.com/814992  **_.filterObj**: Return an object who's members are culled to match a reference array of keys.
 
-* *Vladimir Dronnikov*: "object helpers":https://gist.github.com/816067  **_.freeze**, **_.proxy**, **_.coerce**
+* *Vladimir Dronnikov*: "object helpers":https://gist.github.com/816067  **_.freeze**, **_.proxy**, **_.get**
 
