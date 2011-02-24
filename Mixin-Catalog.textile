@@ -36,3 +36,6 @@ p. (update me!)
 
 * *Vladimir Dronnikov*: "object helpers":https://gist.github.com/816067  **_.freeze**, **_.proxy**, **_.get**
 
+* *Vladimir Dronnikov*: "Practical JSON-schema validator":https://github.com/dvv/underscore.schema/blob/master/index.js
+
+* *Vladimir Dronnikov*: "Query Language For Arrays/Hashes":https://github.com/dvv/underscore.query/blob/master/index.js
