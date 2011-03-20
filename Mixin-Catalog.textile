@@ -42,4 +42,4 @@ p. (update me!)
 
 * *Vladimir Dronnikov*: "Query Language For Arrays/Hashes":https://github.com/dvv/underscore.query/blob/master/index.js
 
-* *thegrandpoobah* suggests this _.retry mixin:  https://github.com/documentcloud/underscore/pull/151
+* *thegrandpoobah* suggests this "_.retry":https://github.com/documentcloud/underscore/pull/151 mixin.
