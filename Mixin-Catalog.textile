@@ -24,6 +24,8 @@ p. (update me!)
 
 * *Matt Mueller*, "Underscore Extension: Observer Pattern":http://mattmueller.me/blog/underscore-extension-observer-pattern is a set of four Node-like methods – **_.on**, **_.once**, **_.emit**, and **_.removeEvent**.
 
+* *Oleg Slobodskoi (@oleg008)* "nodejs style **_.inherits** method":https://gist.github.com/885027 using Object.create and fallback to cloning via prototype
+
 * *Eduard Tsech*  has a sweet git repo named "underscore.string":https://github.com/edtsech/underscore.string which adds many string functions to Underscore.js through mixins.
 
 * *Tim Wood* creates a git repo named "underscore.date":https://github.com/timrwood/underscore.date which mixins Date utility functions to Underscore.js.
