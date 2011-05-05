@@ -44,6 +44,6 @@ p. (update me!)
 
 * *Vladimir Dronnikov*: "Query Language For Arrays/Hashes":https://github.com/dvv/underscore.query/blob/master/index.js
 
-* *thegrandpoobah* suggests this "_.retry":https://github.com/documentcloud/underscore/pull/151 mixin.
+* *thegrandpoobah* suggests this "_.retry":https://gist.github.com/957146 mixin.
 
 * *OnesimusUnbound*: "counter and cycle generator mixin":https://gist.github.com/901648
