@@ -47,3 +47,5 @@ p. (update me!)
 * *thegrandpoobah* suggests this "_.retry":https://gist.github.com/957146 mixin.
 
 * *OnesimusUnbound*: "counter and cycle generator mixin":https://gist.github.com/901648
+
+* *Marçal Juan*: "compact function for Objects mixin":https://gist.github.com/901648
