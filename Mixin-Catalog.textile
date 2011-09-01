@@ -49,3 +49,5 @@ p. (update me!)
 * *OnesimusUnbound*: "counter and cycle generator mixin":https://gist.github.com/901648
 
 * *Marçal Juan*: "compact function for Objects mixin":https://gist.github.com/901648
+
+* *Mario T. Lanza*: "Roll your own objects":https://gist.github.com/1187555 using not just dynamic values, but dynamic keys.
