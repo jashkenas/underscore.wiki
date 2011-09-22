@@ -51,3 +51,5 @@ p. (update me!)
 * *Marçal Juan*: "compact function for Objects mixin":https://gist.github.com/901648
 
 * *Mario T. Lanza*: "Roll your own objects":https://gist.github.com/1187555 using not just dynamic values, but dynamic keys.
+
+* *Arnau Sanchez*: "Mixins":https://gist.github.com/1222480: merge, mash, takeWhile, mapDetect, uniqWith, flatten1.
