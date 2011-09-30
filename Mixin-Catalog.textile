@@ -53,3 +53,5 @@ p. (update me!)
 * *Mario T. Lanza*: "Roll your own objects":https://gist.github.com/1187555 using not just dynamic values, but dynamic keys.
 
 * *Arnau Sanchez*: "Mixins":https://gist.github.com/1222480: merge, mash, takeWhile, mapDetect, uniqWith, flatten1.
+
+* *Adrian Lang*: "_.mapValues":https://github.com/documentcloud/underscore/issues/220#issuecomment-2247310 mapping Objects to Objects
