@@ -55,3 +55,5 @@ p. (update me!)
 * *Arnau Sanchez*: "Mixins":https://gist.github.com/1222480: merge, mash, takeWhile, mapDetect, uniqWith, flatten1.
 
 * *Adrian Lang*: "_.mapValues":https://github.com/documentcloud/underscore/issues/220#issuecomment-2247310 mapping Objects to Objects
+
+* *Paul Harper (benekastah)*: "underscore.loop":https://github.com/benekastah/underscore.loop - adds scheme/clojure like recursive looping with tail-call optimization.
