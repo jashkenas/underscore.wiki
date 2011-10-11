@@ -26,7 +26,7 @@ p. (update me!)
 
 * *Oleg Slobodskoi (@oleg008)* "nodejs style **_.inherits** method":https://gist.github.com/885027 using Object.create and fallback to cloning via prototype
 
-* *Esa-Matti Suuronen*  has a sweet git repo named "underscore.string":http://epeli.github.com/underscore.string//underscore.string which adds many string functions to Underscore.js through mixins.
+* *Esa-Matti Suuronen*  has a sweet git repo named "underscore.string":http://epeli.github.com/underscore.string/ which adds many string functions to Underscore.js through mixins.
 
 * *Tim Wood* creates a git repo named "underscore.date":https://github.com/timrwood/underscore.date which mixins Date utility functions to Underscore.js.
 
