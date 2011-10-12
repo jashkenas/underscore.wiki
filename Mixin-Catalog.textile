@@ -28,7 +28,7 @@ p. (update me!)
 
 * *Esa-Matti Suuronen*  has a sweet git repo named "underscore.string":http://epeli.github.com/underscore.string/ which adds many string functions to Underscore.js through mixins.
 
-* *Tim Wood* creates a git repo named "underscore.date":https://github.com/timrwood/underscore.date which mixins Date utility functions to Underscore.js.
+* *Tim Wood* created a mixin called "underscore.date":https://github.com/timrwood/underscore.date which is a javascript date library for parsing, manipulating, and formatting dates, without modifying the Date.prototype.
 
 * *Omar Yasin* published a mixin in "this gist":https://gist.github.com/669186 that provides a 'printf'-like functionality
 
