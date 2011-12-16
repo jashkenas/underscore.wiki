@@ -59,3 +59,5 @@ p. (update me!)
 * *Paul Harper (benekastah)*: "underscore.loop":https://github.com/benekastah/underscore.loop - adds scheme/clojure like recursive looping with tail-call optimization.
 
 * *Kevin Malakoff (kmalakoff)*: "underscore-awesomer":https://github.com/kmalakoff/underscore-awesomer - many "awesome" functions like 'toJSON'/'parseJSON' for instance serializaion/deserializaion, 'compare', 'keypath' for accessing nested properties, 'remove', 'own'/'disown', 'cloneToDepth', 'toType' conversions using to{X} function as a fallback if the types don't match, etc.
+
+* *Julian Burgess (aubergene)*: "_.rotate":https://gist.github.com/7ecfe624199e68f60258 - Array rotate mixin
