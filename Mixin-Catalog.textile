@@ -61,3 +61,5 @@ p. (update me!)
 * *Kevin Malakoff (kmalakoff)*: "underscore-awesomer":https://github.com/kmalakoff/underscore-awesomer - many "awesome" functions like 'toJSON'/'parseJSON' for instance serializaion/deserializaion, 'compare', 'keypath' for accessing nested properties, 'remove', 'own'/'disown', 'cloneToDepth', 'toType' conversions using to{X} function as a fallback if the types don't match, etc.
 
 * *Julian Burgess (aubergene)*: "_.rotate":https://gist.github.com/7ecfe624199e68f60258 - Array rotate mixin
+
+* *Trevor Parscal (trevorparscal)*: "more-underscore":https://github.com/trevorparscal/more-underscore - More stuff for underscore, such as 'extendClass' (prototypical inheritance), 'objectify' (combine array values with property names) and 'traverse' (get a value from a multi-level collection using an array of keys and indexes).
