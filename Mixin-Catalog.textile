@@ -64,6 +64,6 @@ p. (update me!)
 
 * *Trevor Parscal (trevorparscal)*: "more-underscore":https://github.com/trevorparscal/more-underscore - More stuff for underscore, such as 'extendClass' (prototypical inheritance), 'objectify' (combine array values with property names) and 'traverse' (get a value from a multi-level collection using an array of keys and indexes).
 
-* *tobias104* provides this "_.indexBy":https://gist.github.com/1511207 gist - Combination of _.find and _.indexOf, that returns the index of the first item that passes the test.
+* *tobias104* provides this "_.indexBy":https://gist.github.com/1511207 gist - Combination of *_.find* and *_.indexOf*, that returns the index of the first item that passes the test.
 
 * *Mark Rushakoff (mark-rushakoff)*: "function binding helpers":https://gist.github.com/1515168 - provides two functions similar to *_.bindAll*.  *_.bindFiltered* takes a filter function that operates on function names, and *_.bindMatching* takes a regex for the names of which functions to bind.
