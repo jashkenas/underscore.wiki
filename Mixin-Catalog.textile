@@ -67,5 +67,3 @@ p. (update me!)
 * *tobias104* provides this "_.indexBy":https://gist.github.com/1511207 gist - Combination of *_.find* and *_.indexOf*, that returns the index of the first item that passes the test.
 
 * *Mark Rushakoff (mark-rushakoff)*: "function binding helpers":https://gist.github.com/1515168 - provides two functions similar to *_.bindAll*.  *_.bindFiltered* takes a filter function that operates on function names, and *_.bindMatching* takes a regex for the names of which functions to bind.
-
-* *Adley Eskridge (adleyeskridge)*: Return the "ratio":https://gist.github.com/1527430 of values in a collection that pass a truth test
