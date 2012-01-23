@@ -67,3 +67,5 @@ p. (update me!)
 * *tobias104* provides this "_.indexBy":https://gist.github.com/1511207 gist - Combination of *_.find* and *_.indexOf*, that returns the index of the first item that passes the test.
 
 * *Mark Rushakoff (mark-rushakoff)*: "function binding helpers":https://gist.github.com/1515168 - provides two functions similar to *_.bindAll*.  *_.bindFiltered* takes a filter function that operates on function names, and *_.bindMatching* takes a regex for the names of which functions to bind.
+
+* *Adrian Rossouw (Vertice)*: "Partial function application binders":https://gist.github.com/1629491 - provides a function called *_.partial* which allows you to bind specific arguments, leaving a closure. Also contains a *_.wrapAsync*, which turns non-async calls into the format node.js expects. *_.partialAsync* does both.
