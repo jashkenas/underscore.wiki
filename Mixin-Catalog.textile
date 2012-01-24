@@ -70,4 +70,4 @@ p. (update me!)
 
 * *Adrian Rossouw (Vertice)*: "Partial function application binders":https://gist.github.com/1629491 - provides a function called *_.partial* which allows you to bind specific arguments, leaving a closure. Also contains a *_.wrapAsync*, which turns non-async calls into the format node.js expects. *_.partialAsync* does both.
 
-* *Andreas Briese (AndreasBriese): Addon functions sum, mean, median and nrange (enhanced range) ":https://github.com/".  
+* *Andreas Briese (AndreasBriese)*: Addon functions sum, mean, median and nrange (~enhanced range) :https://gist.github.com/1670507"
