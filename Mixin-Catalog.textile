@@ -73,3 +73,9 @@ p. (update me!)
 * *Andreas Briese (AndreasBriese)*: "Addon functions sum, mean, median and nrange":https://gist.github.com/1670507 (~enhanced range)
 
 * *Simon Kågedal Reimer (skagedal)*: "underscore-pickrandom.js":https://gist.github.com/1709989 -- provides a function, @_.pickRandom(array, [n])@ that picks random elements from an array. It works similar to @_.first(_.shuffle(array, n))@, but is more efficient; it operates in time proportional to @n@ rather than the length of the whole array. 
+
+<hr />
+
+h4. Discussion
+
+This page is a bit hard to browse and quickly find what you need. I'd suggest: 1. group mixins by functionality; 2. emphasize what functions each mixin provides with a short description for each function (more like the underscore main page); 3. put less emphasis on the author. /"skagedal":https://github.com/skagedal (sorry if this isn't the proper way of discussing wiki pages)
