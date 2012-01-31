@@ -71,3 +71,5 @@ p. (update me!)
 * *Adrian Rossouw (Vertice)*: "Partial function application binders":https://gist.github.com/1629491 - provides a function called *_.partial* which allows you to bind specific arguments, leaving a closure. Also contains a *_.wrapAsync*, which turns non-async calls into the format node.js expects. *_.partialAsync* does both.
 
 * *Andreas Briese (AndreasBriese)*: "Addon functions sum, mean, median and nrange":https://gist.github.com/1670507 (~enhanced range)
+
+* *Simon Kågedal Reimer (skagedal)*: "underscore-pickrandom.js":https://gist.github.com/1709989 -- provides a function, @_.pickRandom(array, [n])@ that picks random elements from an array. It works similar to @_.first(_.shuffle(array, n))@, but is more efficient; it operates in time proportional to @n@ rather than the length of the whole array. 
