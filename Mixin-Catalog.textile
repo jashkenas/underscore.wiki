@@ -22,6 +22,8 @@ h3. Mixins in the Wild
 
 p. (update me!)
 
+* (Newest) *Sam Breed*, [underscore.deferred](https://github.com/wookiehangover/underscore.Deferred) implements jQuery-like deferreds in Underscore.
+
 * *Matt Mueller*, "Underscore Extension: Observer Pattern":http://mattmueller.me/blog/underscore-extension-observer-pattern is a set of four Node-like methods – **_.on**, **_.once**, **_.emit**, and **_.removeEvent**.
 
 * *Oleg Slobodskoi (@oleg008)* "nodejs style **_.inherits** method":https://gist.github.com/885027 using Object.create and fallback to cloning via prototype
