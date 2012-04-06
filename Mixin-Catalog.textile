@@ -78,6 +78,8 @@ p. (update me!)
 
 * *Tony Stuck (toekneestuck)*: "underscore.nl2br":https://gist.github.com/1878713 - A simple port of nl2br to Underscore for string manipulation.
 
+* *Ross Cairns (rc1)*: "body":https://gist.github.com/2320760 - provides the middle/body of an array.
+
 <hr />
 
 h4. Discussion
