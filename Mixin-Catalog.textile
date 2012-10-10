@@ -22,7 +22,7 @@ h3. Mixins in the Wild
 
 p. (update me!)
 
-* (Newest) *Elliot Chong*, "underscore.deepExtend":https://gist.github.com/3861963 allows you to deeply combine two objects that share common object keys. Useful for combing complex hashmaps, such as: @_.deepExtend({ "name": { "first": "Earl" }, "job": "Mad Scientist" }, { "name": { "last": "Duncan" }});@ results in @{ "name": { "first": "Earl", "last": "Duncan" }, "job": "Mad Scientist" }@
+* (Newest) *Elliot Chong*, "underscore.deepExtend":https://gist.github.com/3861963 allows you to deeply combine two or more objects that share common object keys. Useful for combining complex hashmaps, such as: @_.deepExtend({ "name": { "first": "Earl" }, "job": "Mad Scientist" }, { "name": { "last": "Duncan" }});@ results in @{ "name": { "first": "Earl", "last": "Duncan" }, "job": "Mad Scientist" }@
 
 * *Sam Breed*, "underscore.deferred":http://github.com/wookiehangover/underscore.Deferred implements jQuery-like deferreds in Underscore.
 
