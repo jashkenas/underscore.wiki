@@ -83,6 +83,7 @@ p. (update me!)
 
 * *Ross Cairns (rc1)*: "body":https://gist.github.com/2320760 - provides the middle/body of an Array.
 
+* *Jaynti Kanani (jdkanani)*: "_.navigateTo":https://gist.github.com/3892475 - navigates object with specified path.
 <hr />
 
 h4. Discussion
