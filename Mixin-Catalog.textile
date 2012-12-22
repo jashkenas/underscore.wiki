@@ -24,6 +24,8 @@ p. (update me!)
 
 * (Newest) *furf*, "underscore.js mixin for plucking nested properties":https://gist.github.com/3208381 is a gist with three mixins: "deep.js":https://gist.github.com/3208381#file__.deep.js to get/set the value of a nested property,  "pluckdeep.js":https://gist.github.com/3208381#file__.pluck_deep.js which returns deeply nested values, and "unpick.js":https://gist.github.com/3208381#file__.unpick.js which returns a copy of an object containing all but the blacklisted properties.
 
+* *Eddie Anderson*, "findKeysByValue.js":https://gist.github.com/4354205 Find object keys for a given value.
+
 * *Mike Jones*, "Underscore.altWhere":https://gist.github.com/3995028 Extends the _.where concept to return object members based on a choice of values in a key:value pair.
 
 * *Elliot Chong*, "underscore.deepExtend":https://gist.github.com/3861963 allows you to deeply combine two or more objects that share common object keys. Useful for combining complex hashmaps, such as: @_.deepExtend({ "name": { "first": "Earl" }, "job": "Mad Scientist" }, { "name": { "last": "Duncan" }});@ results in @{ "name": { "first": "Earl", "last": "Duncan" }, "job": "Mad Scientist" }@
