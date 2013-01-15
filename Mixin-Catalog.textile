@@ -41,6 +41,8 @@ p. (update me!)
 
 * *Esa-Matti Suuronen*  has a sweet git repo named "underscore.string":http://epeli.github.com/underscore.string/ which adds many string functions to Underscore.js through mixins.
 
+* *Jos de Jong* created a mixin "interpolate":https://gist.github.com/4537647, which substitutes properties in a string, for example: @_var msg = _interpolate('Hello, $name!', {name: 'Jos'})@
+
 * *Tim Wood* created a mixin called "Moment.js":https://github.com/timrwood/moment (originally "underscore.date") that parses, validates, manipulates, and displays dates.
 
 * *Omar Yasin* published a mixin in "this gist":https://gist.github.com/669186 that provides a 'printf'-like functionality
