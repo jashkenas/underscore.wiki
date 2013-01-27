@@ -22,7 +22,7 @@ h3. Mixins in the Wild
 
 p. (update me!)
 
-* (newest) *David Beck*, "underscore-template-helpers":https://github.com/dgbeck/underscore-template-helpers is a mixin that allows you to define global helper functions that will always be available in your underscore templates.
+* (newest) *David Beck*, "underscore-template-helpers":https://github.com/rotundasoftware/underscore-template-helpers is a mixin that allows you to define global helper functions that will always be available in your underscore templates.
 
 * *furf*, "underscore.js mixin for plucking nested properties":https://gist.github.com/3208381 is a gist with three mixins: "deep.js":https://gist.github.com/3208381#file__.deep.js to get/set the value of a nested property,  "pluckdeep.js":https://gist.github.com/3208381#file__.pluck_deep.js which returns deeply nested values, and "unpick.js":https://gist.github.com/3208381#file__.unpick.js which returns a copy of an object containing all but the blacklisted properties.
 
