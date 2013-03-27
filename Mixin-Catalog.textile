@@ -18,7 +18,15 @@ _("fabio").capitalize();
 
 ***
 
-h3. Mixins in the Wild
+h3. Strings
+
+* *Esa-Matti Suuronen*  has a sweet git repo named "underscore.string":http://epeli.github.com/underscore.string/ which adds many string functions to Underscore.js through mixins.
+
+* *Jos de Jong* created a mixin "interpolate":https://gist.github.com/4537647, which substitutes properties in a string, for example: @_var msg = _interpolate('Hello, $name!', {name: 'Jos'})@
+
+* "levenshteinDistance":https://gist.github.com/turadg/5258276 - count edits required to turn one string into another
+
+h3. Misc Mixins in the Wild
 
 p. (update me!)
 
@@ -40,10 +48,6 @@ p. (update me!)
 * *Matt Mueller*, "Underscore Extension: Observer Pattern":http://mattmueller.me/blog/underscore-extension-observer-pattern is a set of four Node-like methods – **_.on**, **_.once**, **_.emit**, and **_.removeEvent**.
 
 * *Oleg Slobodskoi (@oleg008)* "nodejs style **_.inherits** method":https://gist.github.com/885027 using Object.create and fallback to cloning via prototype
-
-* *Esa-Matti Suuronen*  has a sweet git repo named "underscore.string":http://epeli.github.com/underscore.string/ which adds many string functions to Underscore.js through mixins.
-
-* *Jos de Jong* created a mixin "interpolate":https://gist.github.com/4537647, which substitutes properties in a string, for example: @_var msg = _interpolate('Hello, $name!', {name: 'Jos'})@
 
 * *Tim Wood* created a mixin called "Moment.js":https://github.com/timrwood/moment (originally "underscore.date") that parses, validates, manipulates, and displays dates.
 
