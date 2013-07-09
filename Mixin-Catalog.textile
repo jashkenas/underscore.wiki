@@ -30,7 +30,9 @@ h3. Misc Mixins in the Wild
 
 p. (update me!)
 
-* (newest) *Andrea Puddu*, "squeeze":https://github.com/psikocrisis/underscore-mixins/ - or JSON extract/flatten - Returns an array with only the string values of the given object (any depth). 
+* (newest) *Ben Sisson*, "underscore-join" adds a function similar to SQL Joins https://github.com/bensisson/underscore-join
+
+* *Andrea Puddu*, "squeeze":https://github.com/psikocrisis/underscore-mixins/ - or JSON extract/flatten - Returns an array with only the string values of the given object (any depth). 
 
 * *David Beck*, "underscore-template-helpers":https://github.com/rotundasoftware/underscore-template-helpers is a mixin that allows you to define global helper functions that will always be available in your underscore templates.
 
