@@ -30,7 +30,7 @@ h3. Misc Mixins in the Wild
 
 p. (update me!)
 
-* (newest) *Ben Sisson*, "underscore-join" adds a function similar to SQL Joins https://github.com/bensisson/underscore-join
+* (newest) *Ben Sisson*, "underscore-join":https://github.com/bensisson/underscore-join adds a function similar to SQL Joins
 
 * *Andrea Puddu*, "squeeze":https://github.com/psikocrisis/underscore-mixins/ - or JSON extract/flatten - Returns an array with only the string values of the given object (any depth). 
 
