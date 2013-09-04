@@ -2,3 +2,5 @@
 "http://documentcloud.github.com/underscore/":http://documentcloud.github.com/underscore/
 
 * See (and update) the "Mixin Catalog":https://github.com/documentcloud/underscore/wiki/Mixin-Catalog
+
+* Editing underscore templates with emacs "web-mode.el":https://github.com/fxbois/web-mode 
