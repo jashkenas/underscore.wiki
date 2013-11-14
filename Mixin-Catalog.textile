@@ -102,6 +102,7 @@ p. (update me!)
 * *Tony Stuck (toekneestuck)*: "underscore.nl2br":https://gist.github.com/1878713 - A simple port of nl2br to Underscore for string manipulation.
 
 * *Ross Cairns (rc1)*: "body":https://gist.github.com/2320760 - provides the middle/body of an Array.
+* *Brian LK (1337)*: "seq":https://gist.github.com/1337/7458929 - executes a list of functions in sequence, each provided with the return of the previous one.
 
 <hr />
 
