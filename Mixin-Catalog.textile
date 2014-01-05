@@ -33,9 +33,9 @@ h3. Misc Mixins in the Wild
 
 p. (update me!)
 
-& *Jmeas*, "Underscore Medley": https://github.com/jmeas/underscore-medley - `containsAny`, `containsAll`, `isSet`, the last of which determines whether it's safe to access an object's properties.
+* (newest) *Jmeas*, "Underscore Medley": https://github.com/jmeas/underscore-medley - `containsAny`, `containsAll`, `isSet`, the last of which determines whether it's safe to access an object's properties.
 
-* (newest) *Kyle Traff*, "_struct.js":https://github.com/ktraff/_struct adds some of the best functional data structures to the Underscore library: @_.zipper([ 1, 2, 3, 4, 5]).right(4).left().val() // 4@
+* *Kyle Traff*, "_struct.js":https://github.com/ktraff/_struct adds some of the best functional data structures to the Underscore library: @_.zipper([ 1, 2, 3, 4, 5]).right(4).left().val() // 4@
 
 * *Ben Sisson*, "underscore-join":https://github.com/bensisson/underscore-join adds a function similar to SQL Joins
 
