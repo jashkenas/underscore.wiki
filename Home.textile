@@ -1,4 +1,4 @@
-* For Docs, License, Tests, and pre-packed downloads, see: http://underscorejs.org/
+* For Docs, License, Tests, and pre-packed downloads, see: "http://underscorejs.org/":http://underscorejs.org
 
 * See (and update) the "Mixin Catalog":https://github.com/documentcloud/underscore/wiki/Mixin-Catalog
 
