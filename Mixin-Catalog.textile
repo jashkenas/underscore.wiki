@@ -17,6 +17,10 @@ _("fabio").capitalize();
 ```
 
 ***
+
+h3. Underscore-contrib
+
+... is probably the single best place to start: "Underscore-contrib":http://documentcloud.github.io/underscore-contrib/
 h3. Underscore convenience
 
 * *Sigfried Gold* offers "underscore-unchained":https://github.com/Sigfried/underscore-unchained, which attaches underscore methods to objects at will and also to their results, so calling chain is unnecessary: @var arr = _.unchain(['a','bb','ccc']); arr.pluck('length').last().range() // [0, 1, 2]@
