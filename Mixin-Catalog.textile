@@ -38,7 +38,7 @@ h3. Misc Mixins in the Wild
 
 p. (update me!)
 
-* *Typicode*, "Underscore.DB":https://github.com/typicode/underscore.db - database-like functions (@insert@, @get@, @save@, @load@, ...).
+* *Typicode*, "underscore-db":https://github.com/typicode/underscore-db - Adds database-like functions (@insert@, @get@, @save@, @load@, ...) for turning objects into small databases.
 
 * *Jmeas*, "Underscore Medley":https://github.com/jmeas/underscore-medley - `containsAny`, `containsAll`, `isSet`, the last of which determines whether it's safe to access an object's properties.
 
