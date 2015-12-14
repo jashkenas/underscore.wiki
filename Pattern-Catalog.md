@@ -1,1 +1,0 @@
-To better serve Underscore's role as a toolkit of composable primitives, this page was created to collect patterns of use demonstrating how underscore's functions can be assembled accomplish a variety of tasks.
